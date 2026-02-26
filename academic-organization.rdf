@@ -1,0 +1,704 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28/"
+     xml:base="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-28="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#assignmentInstructor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#assignmentInstructor">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasTeachingAssignment"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssignment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Instructor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#assignmentSection -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#assignmentSection">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssignment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentInSection -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentInSection">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollmentRecord"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentOfStudent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentOfStudent">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollment"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasCampus -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasCampus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Campus"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasDepartment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasDepartment">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Faculty"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Department"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollment">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollmentRecord -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasEnrollmentRecord">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasMember -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasMember">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#memberOfUnit"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasOrganizationalUnit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasOrganizationalUnit">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#unitofInstitution"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasSection -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasSection">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#sectionOfCourse"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasTeachingAssignment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#hasTeachingAssignment">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Instructor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssignment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#memberOfUnit -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#memberOfUnit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offeredInTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offeredInTerm">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicTerm"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offersCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offersCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Department"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offersProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#offersProgram">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Department"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#sectionOfCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#sectionOfCourse">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#unitofInstitution -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#unitofInstitution"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#capacity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#capacity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#courseCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#courseCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#courseTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#courseTitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#creditHours -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#creditHours">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#email -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#email">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#employeeID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#employeeID">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Employee"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentStatus -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#enrollmentStatus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#finalGrade -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#finalGrade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#GradeRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#fullName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#fullName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#phoneNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#phoneNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#programName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#programName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#sectionNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#sectionNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#studentID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#studentID">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicOffering -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicOffering"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicProcess"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicRecord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicRecord"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicStaff -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicStaff">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Employee"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicTerm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicTerm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TimeEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AdministrativeStaff -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AdministrativeStaff">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Employee"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Instructor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Assessment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Assessment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Campus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Campus">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#College -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#College">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicOffering"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#CourseSection">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicOffering"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#DegreeProgram -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#DegreeProgram">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Department -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Department">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Faculty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Employee -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Employee">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enrollment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Faculty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Faculty">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#GradeRecord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#GradeRecord">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicRecord"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#GraduateStudent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#GraduateStudent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Instructor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Instructor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicStaff"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Organization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Organization"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Program">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicOffering"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#ProgramOffice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#ProgramOffice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#OrganizationalUnit"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#studentID"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssignment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssignment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssistant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TeachingAssistant">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicStaff"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TimeEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TimeEntity"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TranscriptRecord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TranscriptRecord">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicRecord"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#UndergraduateStudent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#UndergraduateStudent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#University -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#University">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#AcademicInstitution"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course_CS101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course_CS101">
+        <untitled-ontology-28:courseCode>CS101</untitled-ontology-28:courseCode>
+        <untitled-ontology-28:courseTitle>Introduction to Computing</untitled-ontology-28:courseTitle>
+        <untitled-ontology-28:creditHours rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</untitled-ontology-28:creditHours>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Dept_DataScience -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Dept_DataScience"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enroll_Hubab_CS101_F25 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Enroll_Hubab_CS101_F25">
+        <untitled-ontology-28:enrollmentInSection rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Section_CS101_F25_01"/>
+        <untitled-ontology-28:enrollmentOfStudent rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student_Hubab"/>
+        <untitled-ontology-28:enrollmentDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-09-01T09:00:00</untitled-ontology-28:enrollmentDate>
+        <untitled-ontology-28:enrollmentStatus>enrolled</untitled-ontology-28:enrollmentStatus>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Fac_Engineering -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Fac_Engineering">
+        <untitled-ontology-28:hasDepartment rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Dept_DataScience"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Inst_Cristani -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Inst_Cristani">
+        <untitled-ontology-28:memberOfUnit rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Dept_DataScience"/>
+        <untitled-ontology-28:email>matteo.cristani@univr.it</untitled-ontology-28:email>
+        <untitled-ontology-28:employeeID>VR890</untitled-ontology-28:employeeID>
+        <untitled-ontology-28:fullName>Matteo Cristani</untitled-ontology-28:fullName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Section_CS101_F25_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Section_CS101_F25_01">
+        <untitled-ontology-28:offeredInTerm rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Term_Fall2025"/>
+        <untitled-ontology-28:sectionOfCourse rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Course_CS101"/>
+        <untitled-ontology-28:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40</untitled-ontology-28:capacity>
+        <untitled-ontology-28:sectionNumber>01</untitled-ontology-28:sectionNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student_Hubab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Student_Hubab">
+        <untitled-ontology-28:memberOfUnit rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Dept_DataScience"/>
+        <untitled-ontology-28:email>hubab.alvi@univr.it</untitled-ontology-28:email>
+        <untitled-ontology-28:fullName>HubabAlvi</untitled-ontology-28:fullName>
+        <untitled-ontology-28:studentID>VR564741</untitled-ontology-28:studentID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TA_CS101_F25 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#TA_CS101_F25">
+        <untitled-ontology-28:assignmentInstructor rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Inst_Cristani"/>
+        <untitled-ontology-28:assignmentSection rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Section_CS101_F25_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Term_Fall2025 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Term_Fall2025"/>
+    
+
+
+    <!-- http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Uni_VR -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Uni_VR">
+        <untitled-ontology-28:hasOrganizationalUnit rdf:resource="http://www.semanticweb.org/muneebahmedkhan/ontologies/2026/1/untitled-ontology-28#Fac_Engineering"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
